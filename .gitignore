@@ -1,0 +1,12 @@
+﻿# Ignore environment file (bot token)
+.env
+
+# Node.js dependencies
+node_modules/
+
+# Optional logs
+logs/
+*.log
+
+# Optional temp files
+*.tmp
